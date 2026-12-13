@@ -6,6 +6,14 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+### Added
+- `docs/reports/2026-12-13-field-learnings-december.md`: 21 ways of working learned in field use
+  since 0.3.0 and not yet in the skill (the model reads and code computes; three layers for
+  figures in LLM answers; read every answer after a release; report turns whose tool calls all
+  failed; red-on-base proof; state on every terminal path; safe git beside a human who merges;
+  findings as issues answered in their own thread; one decision per message), each with why, and
+  the skill-text changes they suggest. No skill text changed.
+
 ## [0.3.0] - 2026-11-10
 
 ### Added
